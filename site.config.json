@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "displayName": "_gosogood",
+  "handle": "gosogood",
+  "site": {
+    "domain": "gosogood.xyz",
+    "url": "https://gosogood.xyz/"
+  },
+  "theme": {
+    "default": "dark",
+    "allowToggle": true
+  },
+  "background": {
+    "glow": true,
+    "grid": true
+  },
+  "music": {
+    "enabled": false,
+    "src": "",
+    "volume": 0.35
+  },
+  "profile": {
+    "role": {
+      "th": "นักพัฒนาแอป Windows และเว็บ",
+      "en": "Windows & web developer",
+      "zh": "Windows 与网页开发者"
+    },
+    "bio": {
+      "th": "สร้างแอปเดสก์ท็อปสำหรับ Windows และเว็บเล็ก ๆ ที่โหลดไว ไม่รบกวน และใช้งานง่าย — ช่องทางและผลงานทั้งหมดของผมอยู่หน้านี้",
+      "en": "I build desktop apps for Windows and small web tools that load fast, stay out of the way and are easy to use — every channel and project of mine lives on this page.",
+      "zh": "做 Windows 桌面应用和轻量网页小工具：加载快、不打扰、上手就用——我的全部渠道和作品都在这一页。"
+    },
+    "creditTitle": {
+      "th": "ใช้ได้ฟรี — แค่ให้เครดิตผลงาน",
+      "en": "Free to use — just credit the work",
+      "zh": "免费使用——只需注明出处"
+    },
+    "creditBody": {
+      "th": "ทุกโปรเจกต์เปิดใช้ฟรีทุกฟีเจอร์ ไม่มี paywall ไม่มีโฆษณา และไม่มีตัวติดตาม",
+      "en": "Every project ships every feature for free — no paywalls, no ads and no trackers.",
+      "zh": "所有项目全部功能免费——没有付费墙、没有广告、没有跟踪器。"
+    }
+  },
+  "channels": [
+    {
+      "id": "github",
+      "kind": "link",
+      "handle": "@gosogood",
+      "href": "https://github.com/gosogood"
+    },
+    {
+      "id": "instagram",
+      "kind": "link",
+      "handle": "@_gosogood",
+      "href": "https://www.instagram.com/_gosogood/"
+    },
+    {
+      "id": "x",
+      "kind": "link",
+      "handle": "@gosogood",
+      "href": "https://x.com/gosogood"
+    },
+    {
+      "id": "discord",
+      "kind": "copy",
+      "handle": "_gosogood"
+    },
+    {
+      "id": "email",
+      "kind": "email",
+      "handle": "soskbwisusgebwkoaaivvsijs@gmail.com",
+      "href": "mailto:soskbwisusgebwkoaaivvsijs@gmail.com"
+    }
+  ],
+  "projects": [
+    {
+      "id": "astrabio",
+      "index": "01",
+      "title": "AstraBio",
+      "monogram": "AB",
+      "type": "web",
+      "state": "active",
+      "links": [
+        {
+          "kind": "repo",
+          "href": "https://github.com/gosogood/astrabio"
+        }
+      ],
+      "description": {
+        "th": "bio-link สำหรับเกมเมอร์และครีเอเตอร์ — หน้าโปรไฟล์พร้อมเพลง เอฟเฟกต์ และแดชบอร์ดในตัว",
+        "en": "A bio-link platform for gamers and creators — profile pages with music, effects and a built-in dashboard.",
+        "zh": "面向玩家和创作者的 bio-link 平台——个人主页带音乐、特效和内置面板。"
+      }
+    },
+    {
+      "id": "instant-file-search",
+      "index": "02",
+      "title": "Instant File Search",
+      "monogram": "IF",
+      "type": "desktop",
+      "state": "active",
+      "links": [
+        {
+          "kind": "repo",
+          "href": "https://github.com/gosogood/instant-file-search"
+        }
+      ],
+      "description": {
+        "th": "ตัวค้นหาไฟล์บน Windows สไตล์ Dynamic Island — กด Alt+Space พิมพ์ชื่อไฟล์แล้วเจอทันที",
+        "en": "A Dynamic Island-style file launcher for Windows — hit Alt+Space, type and find files instantly.",
+        "zh": "Dynamic Island 风格的 Windows 文件启动器——按 Alt+Space，输入即可秒搜文件。"
+      }
+    },
+    {
+      "id": "spotify-dynamic-island",
+      "index": "03",
+      "title": "Spotify Dynamic Island",
+      "monogram": "SD",
+      "type": "desktop",
+      "state": "active",
+      "links": [
+        {
+          "kind": "repo",
+          "href": "https://github.com/gosogood/spotify-dynamic-island"
+        }
+      ],
+      "description": {
+        "th": "แผงควบคุม Spotify แบบลอยตัวดีไซน์ Liquid Glass พร้อมเนื้อเพลงซิงก์จาก LRCLIB",
+        "en": "A floating Liquid Glass Spotify panel with playback controls and synced lyrics from LRCLIB.",
+        "zh": "Liquid Glass 风格的悬浮 Spotify 面板，带播放控制与来自 LRCLIB 的同步歌词。"
+      }
+    },
+    {
+      "id": "pass-forge-pro",
+      "index": "04",
+      "title": "Pass Forge Pro",
+      "monogram": "PF",
+      "type": "web",
+      "state": "active",
+      "links": [
+        {
+          "kind": "live",
+          "href": "https://pass-forge-pro.netlify.app/"
+        }
+      ],
+      "description": {
+        "th": "เครื่องมือสร้างรหัสผ่านและ passphrase ที่ทำงานในเบราว์เซอร์ทั้งหมด",
+        "en": "A password and passphrase generator that runs entirely in your browser.",
+        "zh": "完全在浏览器中运行的密码与口令生成器。"
+      }
+    },
+    {
+      "id": "project-landing",
+      "index": "05",
+      "title": "project / landing",
+      "monogram": "PL",
+      "type": "web",
+      "state": "active",
+      "links": [
+        {
+          "kind": "live",
+          "href": "https://gosogood.github.io/project/"
+        },
+        {
+          "kind": "repo",
+          "href": "https://github.com/gosogood/project"
+        }
+      ],
+      "description": {
+        "th": "หน้าแลนดิ้งทดลองเลย์เอาต์ แอนิเมชัน และ CSS ล้วน ๆ บน GitHub Pages",
+        "en": "A landing-page experiment with layout, motion and plain CSS on GitHub Pages.",
+        "zh": "部署在 GitHub Pages 上的落地页实验——布局、动效与纯 CSS。"
+      }
+    },
+    {
+      "id": "portfolio",
+      "index": "06",
+      "title": "gosogood.xyz",
+      "monogram": "GX",
+      "type": "web",
+      "state": "active",
+      "links": [
+        {
+          "kind": "live",
+          "href": "https://gosogood.xyz/"
+        }
+      ],
+      "description": {
+        "th": "หน้า bio หน้าเดียวที่คุณกำลังดูอยู่ — รวมทุกช่องทางและผลงาน รองรับ 3 ภาษา",
+        "en": "The one-page bio you’re reading now — every channel and project in three languages.",
+        "zh": "你正在看的单页 bio——全部渠道与作品，支持三种语言。"
+      }
+    },
+    {
+      "id": "new-year-countdown",
+      "index": "07",
+      "title": "New Year Countdown",
+      "monogram": "NY",
+      "type": "web",
+      "state": "active",
+      "links": [
+        {
+          "kind": "live",
+          "href": "https://gosogood.xyz/new-year-countdown/"
+        },
+        {
+          "kind": "repo",
+          "href": "https://github.com/gosogood/new-year-countdown"
+        }
+      ],
+      "description": {
+        "th": "เว็บนับถอยหลังปีใหม่ไฟล์เดียว ธีมแก้วมิดไนต์ พร้อมพลุ คอนเฟตตี และปีบนหน้าเว็บเปลี่ยนเองทุกปี",
+        "en": "A single-file New Year countdown with a midnight glass look, fireworks, confetti and a year that rolls over on its own.",
+        "zh": "单文件新年倒计时——午夜玻璃质感，带烟花、彩纸，年份自动更新。"
+      }
+    }
+  ],
+  "archive": {
+    "title": "Warp.exe",
+    "href": "https://warp-exe.netlify.app/",
+    "state": "archived"
+  }
+}
